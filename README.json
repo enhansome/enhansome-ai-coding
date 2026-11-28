@@ -19,7 +19,7 @@
             "open_issues": 350,
             "owner": "TabbyML",
             "repo": "tabby",
-            "stars": 33949,
+            "stars": 33947,
             "topics": [
               "ai",
               "codegen",
@@ -50,28 +50,7 @@
             "open_issues": 63,
             "owner": "fauxpilot",
             "repo": "fauxpilot",
-            "stars": 14643,
-            "topics": []
-          },
-          "first_seen": "2026-08-29T00:38:00.020Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Bloop",
-          "description": "bloop is a (AI-powered) fast code search engine written in Rust.",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": "bloop is a fast code search engine written in Rust.",
-            "homepage": "https://bloop.ai",
-            "id": 576642715,
-            "language": "Rust",
-            "license": "Apache-2.0",
-            "last_commit": "2024-12-04T17:39:21Z",
-            "open_issues": 43,
-            "owner": "BloopAI",
-            "repo": "bloop",
-            "stars": 9469,
+            "stars": 14642,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -88,11 +67,11 @@
             "id": 774497032,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T22:47:40Z",
-            "open_issues": 159,
+            "last_commit": "2026-11-28T22:07:44Z",
+            "open_issues": 148,
             "owner": "MervinPraison",
             "repo": "PraisonAI",
-            "stars": 9388,
+            "stars": 9610,
             "topics": [
               "agents",
               "ai",
@@ -119,6 +98,27 @@
         },
         {
           "node_type": "item",
+          "title": "Bloop",
+          "description": "bloop is a (AI-powered) fast code search engine written in Rust.",
+          "children": [],
+          "repo_info": {
+            "archived": true,
+            "description": "bloop is a fast code search engine written in Rust.",
+            "homepage": "https://bloop.ai",
+            "id": 576642715,
+            "language": "Rust",
+            "license": "Apache-2.0",
+            "last_commit": "2024-12-04T17:39:21Z",
+            "open_issues": 43,
+            "owner": "BloopAI",
+            "repo": "bloop",
+            "stars": 9469,
+            "topics": []
+          },
+          "first_seen": "2026-08-29T00:38:00.020Z"
+        },
+        {
+          "node_type": "item",
           "title": "TurboPilot",
           "description": "CPU based copilot clone",
           "children": [],
@@ -133,7 +133,7 @@
             "open_issues": 18,
             "owner": "ravenscroftj",
             "repo": "turbopilot",
-            "stars": 3759,
+            "stars": 3758,
             "topics": [
               "code-completion",
               "cpp",
@@ -159,7 +159,7 @@
             "open_issues": 66,
             "owner": "twinnydotdev",
             "repo": "twinny",
-            "stars": 3709,
+            "stars": 3710,
             "topics": [
               "ai-coding-assistant",
               "artificial-intelligence",
@@ -225,7 +225,7 @@
             "open_issues": 17,
             "owner": "sahil280114",
             "repo": "codealpaca",
-            "stars": 1516,
+            "stars": 1515,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -246,7 +246,7 @@
             "open_issues": 28,
             "owner": "salesforce",
             "repo": "CodeTF",
-            "stars": 1474,
+            "stars": 1473,
             "topics": [
               "ai4code",
               "ai4se",
@@ -610,7 +610,7 @@
             "open_issues": 16,
             "owner": "google-deepmind",
             "repo": "code_contests",
-            "stars": 2201,
+            "stars": 2199,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -662,7 +662,7 @@
             "open_issues": 116,
             "owner": "meta-llama",
             "repo": "codellama",
-            "stars": 16195,
+            "stars": 16193,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -683,7 +683,7 @@
             "open_issues": 187,
             "owner": "zai-org",
             "repo": "CodeGeeX",
-            "stars": 8809,
+            "stars": 8806,
             "topics": [
               "code-generation",
               "pretrained-models",
@@ -708,7 +708,7 @@
             "open_issues": 48,
             "owner": "salesforce",
             "repo": "CodeGen",
-            "stars": 5181,
+            "stars": 5182,
             "topics": [
               "codex",
               "generativemodel",
@@ -896,7 +896,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-08-27T15:25:27Z",
-            "open_issues": 601,
+            "open_issues": 603,
             "owner": "jamesmurdza",
             "repo": "awesome-ai-devtools",
             "stars": 4002,
@@ -938,7 +938,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:11:54.056Z",
+    "last_updated": "2026-11-28T22:33:20.771Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome AI Coding",
@@ -950,7 +950,7 @@
       "open_issues": 67,
       "owner": "wsxiaoys",
       "repo": "awesome-ai-coding",
-      "stars": 769,
+      "stars": 768,
       "topics": [
         "ai",
         "awesome",
