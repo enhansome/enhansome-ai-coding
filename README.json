@@ -19,7 +19,7 @@
             "open_issues": 350,
             "owner": "TabbyML",
             "repo": "tabby",
-            "stars": 33947,
+            "stars": 33944,
             "topics": [
               "ai",
               "codegen",
@@ -67,11 +67,11 @@
             "id": 774497032,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T22:27:44Z",
-            "open_issues": 149,
+            "last_commit": "2026-11-30T13:13:19Z",
+            "open_issues": 150,
             "owner": "MervinPraison",
             "repo": "PraisonAI",
-            "stars": 9764,
+            "stars": 9823,
             "topics": [
               "agents",
               "ai",
@@ -112,7 +112,7 @@
             "open_issues": 43,
             "owner": "BloopAI",
             "repo": "bloop",
-            "stars": 9470,
+            "stars": 9469,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -133,7 +133,7 @@
             "open_issues": 18,
             "owner": "ravenscroftj",
             "repo": "turbopilot",
-            "stars": 3758,
+            "stars": 3756,
             "topics": [
               "code-completion",
               "cpp",
@@ -155,7 +155,7 @@
             "id": 681211986,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-24T13:10:27Z",
+            "last_commit": "2026-11-30T15:03:24Z",
             "open_issues": 67,
             "owner": "twinnydotdev",
             "repo": "twinny",
@@ -662,7 +662,7 @@
             "open_issues": 116,
             "owner": "meta-llama",
             "repo": "codellama",
-            "stars": 16193,
+            "stars": 16190,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -683,7 +683,7 @@
             "open_issues": 187,
             "owner": "zai-org",
             "repo": "CodeGeeX",
-            "stars": 8807,
+            "stars": 8804,
             "topics": [
               "code-generation",
               "pretrained-models",
@@ -708,7 +708,7 @@
             "open_issues": 48,
             "owner": "salesforce",
             "repo": "CodeGen",
-            "stars": 5181,
+            "stars": 5182,
             "topics": [
               "codex",
               "generativemodel",
@@ -896,10 +896,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-08-27T15:25:27Z",
-            "open_issues": 603,
+            "open_issues": 613,
             "owner": "jamesmurdza",
             "repo": "awesome-ai-devtools",
-            "stars": 4002,
+            "stars": 4001,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -938,7 +938,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:49:36.282Z",
+    "last_updated": "2026-12-01T07:11:52.188Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome AI Coding",
@@ -947,7 +947,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-03-02T02:12:50Z",
-      "open_issues": 68,
+      "open_issues": 70,
       "owner": "wsxiaoys",
       "repo": "awesome-ai-coding",
       "stars": 768,
