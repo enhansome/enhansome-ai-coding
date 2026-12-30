@@ -9,17 +9,17 @@
           "description": "An opensource / on-prem alternative to GitHub Copilot.",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "Self-hosted AI coding assistant",
             "homepage": "https://tabbyml.com",
             "id": 614764248,
             "language": "Rust",
             "license": "NOASSERTION",
             "last_commit": "2026-06-30T20:38:02Z",
-            "open_issues": 351,
+            "open_issues": 345,
             "owner": "TabbyML",
             "repo": "tabby",
-            "stars": 33946,
+            "stars": 33909,
             "topics": [
               "ai",
               "codegen",
@@ -50,7 +50,7 @@
             "open_issues": 63,
             "owner": "fauxpilot",
             "repo": "fauxpilot",
-            "stars": 14637,
+            "stars": 14615,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -62,16 +62,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+            "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
             "homepage": "https://praison.ai",
             "id": 774497032,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T13:58:25Z",
+            "last_commit": "2026-12-29T16:01:48Z",
             "open_issues": 163,
             "owner": "MervinPraison",
             "repo": "PraisonAI",
-            "stars": 9839,
+            "stars": 10643,
             "topics": [
               "agents",
               "ai",
@@ -112,7 +112,7 @@
             "open_issues": 43,
             "owner": "BloopAI",
             "repo": "bloop",
-            "stars": 9471,
+            "stars": 9457,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -133,7 +133,7 @@
             "open_issues": 18,
             "owner": "ravenscroftj",
             "repo": "turbopilot",
-            "stars": 3757,
+            "stars": 3754,
             "topics": [
               "code-completion",
               "cpp",
@@ -155,11 +155,11 @@
             "id": 681211986,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T15:03:24Z",
-            "open_issues": 68,
+            "last_commit": "2026-12-02T14:52:39Z",
+            "open_issues": 88,
             "owner": "twinnydotdev",
             "repo": "twinny",
-            "stars": 3712,
+            "stars": 3734,
             "topics": [
               "ai-coding-assistant",
               "artificial-intelligence",
@@ -199,7 +199,7 @@
             "open_issues": 24,
             "owner": "context-labs",
             "repo": "autodoc",
-            "stars": 2374,
+            "stars": 2378,
             "topics": [
               "cli-tool",
               "documentation-generator",
@@ -225,7 +225,7 @@
             "open_issues": 17,
             "owner": "sahil280114",
             "repo": "codealpaca",
-            "stars": 1515,
+            "stars": 1516,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -243,7 +243,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2025-05-01T17:27:13Z",
-            "open_issues": 28,
+            "open_issues": 27,
             "owner": "salesforce",
             "repo": "CodeTF",
             "stars": 1474,
@@ -276,10 +276,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-04-24T15:38:19Z",
-            "open_issues": 10,
+            "open_issues": 11,
             "owner": "ferrislucas",
             "repo": "promptr",
-            "stars": 953,
+            "stars": 951,
             "topics": [
               "ai",
               "chatgpt",
@@ -316,7 +316,7 @@
             "open_issues": 45,
             "owner": "rksm",
             "repo": "org-ai",
-            "stars": 823,
+            "stars": 825,
             "topics": [
               "ai",
               "chatgpt",
@@ -341,10 +341,10 @@
             "language": "Jupyter Notebook",
             "license": "MIT",
             "last_commit": "2025-02-05T19:27:52Z",
-            "open_issues": 14,
+            "open_issues": 16,
             "owner": "bigcode-project",
             "repo": "octopack",
-            "stars": 482,
+            "stars": 484,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -365,7 +365,7 @@
             "open_issues": 2,
             "owner": "codeintegrity-ai",
             "repo": "mutahunter",
-            "stars": 305,
+            "stars": 306,
             "topics": [
               "artificial-intelligence",
               "automated-testing",
@@ -449,7 +449,7 @@
             "open_issues": 0,
             "owner": "arctic-cli",
             "repo": "interface",
-            "stars": 153,
+            "stars": 154,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -472,31 +472,6 @@
             "repo": "PromptMate",
             "stars": 91,
             "topics": []
-          },
-          "first_seen": "2026-08-29T00:38:00.020Z"
-        },
-        {
-          "node_type": "item",
-          "title": "batchai",
-          "description": "A supplement to Copilot and Cursor - utilizes AI for batch processing of project codes",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": "Supplement of Copilot and Cursor - utilizes AI for batch processing of the entire codebase (对Copilot和Cursor们的补充：用 AI 批量处理项目代码)",
-            "homepage": "https://example.batchai.kailash.cloud:8443",
-            "id": 869273264,
-            "language": "Go",
-            "license": "MIT",
-            "last_commit": "2025-02-10T15:01:46Z",
-            "open_issues": 0,
-            "owner": "qiangyt",
-            "repo": "batchai",
-            "stars": 86,
-            "topics": [
-              "ai",
-              "copilot",
-              "cursor"
-            ]
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
         },
@@ -568,7 +543,7 @@
             "open_issues": 14,
             "owner": "github",
             "repo": "CodeSearchNet",
-            "stars": 2443,
+            "stars": 2444,
             "topics": [
               "bert",
               "cnn",
@@ -662,7 +637,7 @@
             "open_issues": 116,
             "owner": "meta-llama",
             "repo": "codellama",
-            "stars": 16191,
+            "stars": 16174,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -680,10 +655,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2024-08-13T05:59:38Z",
-            "open_issues": 187,
+            "open_issues": 190,
             "owner": "zai-org",
             "repo": "CodeGeeX",
-            "stars": 8803,
+            "stars": 8790,
             "topics": [
               "code-generation",
               "pretrained-models",
@@ -708,7 +683,7 @@
             "open_issues": 48,
             "owner": "salesforce",
             "repo": "CodeGen",
-            "stars": 5182,
+            "stars": 5175,
             "topics": [
               "codex",
               "generativemodel",
@@ -736,7 +711,7 @@
             "open_issues": 87,
             "owner": "salesforce",
             "repo": "CodeT5",
-            "stars": 3083,
+            "stars": 3082,
             "topics": [
               "code-generation",
               "code-intelligence",
@@ -763,7 +738,7 @@
             "open_issues": 14,
             "owner": "VHellendoorn",
             "repo": "Code-LMs",
-            "stars": 1841,
+            "stars": 1832,
             "topics": [
               "deep-learning",
               "gpt-2",
@@ -857,7 +832,7 @@
             "open_issues": 0,
             "owner": "daxaur",
             "repo": "openpaw",
-            "stars": 183,
+            "stars": 196,
             "topics": [
               "ai-agent",
               "anthropic",
@@ -894,12 +869,12 @@
             "homepage": null,
             "id": 674164679,
             "language": null,
-            "license": null,
-            "last_commit": "2026-08-27T15:25:27Z",
-            "open_issues": 617,
+            "license": "CC0-1.0",
+            "last_commit": "2026-12-29T17:07:24Z",
+            "open_issues": 979,
             "owner": "jamesmurdza",
             "repo": "awesome-ai-devtools",
-            "stars": 4001,
+            "stars": 4014,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -916,11 +891,11 @@
             "id": 668219074,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T23:09:25Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-28T04:27:37Z",
+            "open_issues": 10,
             "owner": "ErikBjare",
             "repo": "are-copilots-local-yet",
-            "stars": 597,
+            "stars": 594,
             "topics": [
               "copilot",
               "github-copilot",
@@ -938,7 +913,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T14:02:34.935Z",
+    "last_updated": "2026-12-30T04:04:32.940Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome AI Coding",
@@ -947,10 +922,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-03-02T02:12:50Z",
-      "open_issues": 71,
+      "open_issues": 96,
       "owner": "wsxiaoys",
       "repo": "awesome-ai-coding",
-      "stars": 768,
+      "stars": 766,
       "topics": [
         "ai",
         "awesome",
