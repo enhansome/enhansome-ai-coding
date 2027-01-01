@@ -16,10 +16,10 @@
             "language": "Rust",
             "license": "NOASSERTION",
             "last_commit": "2026-06-30T20:38:02Z",
-            "open_issues": 345,
+            "open_issues": 344,
             "owner": "TabbyML",
             "repo": "tabby",
-            "stars": 33909,
+            "stars": 33901,
             "topics": [
               "ai",
               "codegen",
@@ -50,7 +50,7 @@
             "open_issues": 63,
             "owner": "fauxpilot",
             "repo": "fauxpilot",
-            "stars": 14615,
+            "stars": 14618,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -67,11 +67,11 @@
             "id": 774497032,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-29T16:01:48Z",
-            "open_issues": 163,
+            "last_commit": "2027-01-01T22:24:07Z",
+            "open_issues": 89,
             "owner": "MervinPraison",
             "repo": "PraisonAI",
-            "stars": 10643,
+            "stars": 10678,
             "topics": [
               "agents",
               "ai",
@@ -112,7 +112,7 @@
             "open_issues": 43,
             "owner": "BloopAI",
             "repo": "bloop",
-            "stars": 9457,
+            "stars": 9455,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -133,7 +133,7 @@
             "open_issues": 18,
             "owner": "ravenscroftj",
             "repo": "turbopilot",
-            "stars": 3754,
+            "stars": 3752,
             "topics": [
               "code-completion",
               "cpp",
@@ -156,10 +156,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-12-02T14:52:39Z",
-            "open_issues": 88,
+            "open_issues": 91,
             "owner": "twinnydotdev",
             "repo": "twinny",
-            "stars": 3734,
+            "stars": 3733,
             "topics": [
               "ai-coding-assistant",
               "artificial-intelligence",
@@ -199,7 +199,7 @@
             "open_issues": 24,
             "owner": "context-labs",
             "repo": "autodoc",
-            "stars": 2378,
+            "stars": 2377,
             "topics": [
               "cli-tool",
               "documentation-generator",
@@ -279,7 +279,7 @@
             "open_issues": 11,
             "owner": "ferrislucas",
             "repo": "promptr",
-            "stars": 951,
+            "stars": 950,
             "topics": [
               "ai",
               "chatgpt",
@@ -344,7 +344,7 @@
             "open_issues": 16,
             "owner": "bigcode-project",
             "repo": "octopack",
-            "stars": 484,
+            "stars": 482,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -365,7 +365,7 @@
             "open_issues": 2,
             "owner": "codeintegrity-ai",
             "repo": "mutahunter",
-            "stars": 306,
+            "stars": 307,
             "topics": [
               "artificial-intelligence",
               "automated-testing",
@@ -585,7 +585,7 @@
             "open_issues": 16,
             "owner": "google-deepmind",
             "repo": "code_contests",
-            "stars": 2200,
+            "stars": 2199,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -637,7 +637,7 @@
             "open_issues": 116,
             "owner": "meta-llama",
             "repo": "codellama",
-            "stars": 16174,
+            "stars": 16173,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -655,10 +655,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2024-08-13T05:59:38Z",
-            "open_issues": 190,
+            "open_issues": 189,
             "owner": "zai-org",
             "repo": "CodeGeeX",
-            "stars": 8790,
+            "stars": 8788,
             "topics": [
               "code-generation",
               "pretrained-models",
@@ -784,7 +784,7 @@
             "open_issues": 4,
             "owner": "dpfried",
             "repo": "incoder",
-            "stars": 313,
+            "stars": 312,
             "topics": []
           },
           "first_seen": "2026-08-29T00:38:00.020Z"
@@ -870,8 +870,8 @@
             "id": 674164679,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-12-29T17:07:24Z",
-            "open_issues": 979,
+            "last_commit": "2027-01-01T21:15:44Z",
+            "open_issues": 1021,
             "owner": "jamesmurdza",
             "repo": "awesome-ai-devtools",
             "stars": 4014,
@@ -892,7 +892,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-12-28T04:27:37Z",
-            "open_issues": 10,
+            "open_issues": 11,
             "owner": "ErikBjare",
             "repo": "are-copilots-local-yet",
             "stars": 594,
@@ -913,7 +913,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-30T04:04:32.940Z",
+    "last_updated": "2027-01-01T22:25:42.372Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome AI Coding",
@@ -922,7 +922,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-03-02T02:12:50Z",
-      "open_issues": 96,
+      "open_issues": 97,
       "owner": "wsxiaoys",
       "repo": "awesome-ai-coding",
       "stars": 766,

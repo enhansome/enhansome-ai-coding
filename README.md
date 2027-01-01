@@ -1,6 +1,6 @@
 # Awesome-AI-Coding with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 560,914 | 🐛 101 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 562,548 | 🐛 101 | 📅 2026-09-02
 [![Made With Love](https://img.shields.io/badge/Made%20With-Love-orange.svg)](https://github.com/wsxiaoys/awesome-ai-coding)
 
 A list of AI coding topics.
@@ -10,22 +10,22 @@ A list of AI coding topics.
 ## Projects
 
 * [🐾 Tabby](https://github.com/TabbyML/tabby) ⚠️ Archived: An opensource / on-prem alternative to GitHub Copilot.
-* [Fauxpilot](https://github.com/fauxpilot/fauxpilot) ⭐ 14,615 | 🐛 63 | 🌐 Python | 📅 2024-04-09: Code completion server with *CodeGen*.
-* [PraisonAI](https://github.com/MervinPraison/PraisonAI) ⭐ 10,643 | 🐛 163 | 🌐 Python | 📅 2026-12-29: Multi-AI Agents framework with 100+ LLM support, MCP integration, agentic workflows for code generation, and built-in memory.
+* [Fauxpilot](https://github.com/fauxpilot/fauxpilot) ⭐ 14,618 | 🐛 63 | 🌐 Python | 📅 2024-04-09: Code completion server with *CodeGen*.
+* [PraisonAI](https://github.com/MervinPraison/PraisonAI) ⭐ 10,678 | 🐛 89 | 🌐 Python | 📅 2027-01-01: Multi-AI Agents framework with 100+ LLM support, MCP integration, agentic workflows for code generation, and built-in memory.
 * <s>[Bloop](https://github.com/BloopAI/bloop) ⚠️ Archived: bloop is a (AI-powered) fast code search engine written in Rust.</s>
   * Pivot to AI powered legacy code migration: <https://bloop.ai/>
 * [TurboPilot](https://github.com/ravenscroftj/turbopilot) ⚠️ Archived: CPU based copilot clone
-* [Twinny](https://github.com/rjmacarthy/twinny) ⭐ 3,734 | 🐛 88 | 🌐 TypeScript | 📅 2026-12-02: ollama based AI code completion plugin
-* [Autodoc](https://github.com/context-labs/autodoc) ⭐ 2,378 | 🐛 24 | 🌐 TypeScript | 📅 2024-08-12: Generate codebase documentation use LLM (OpenAI / Alpaca)
+* [Twinny](https://github.com/rjmacarthy/twinny) ⭐ 3,733 | 🐛 91 | 🌐 TypeScript | 📅 2026-12-02: ollama based AI code completion plugin
+* [Autodoc](https://github.com/context-labs/autodoc) ⭐ 2,377 | 🐛 24 | 🌐 TypeScript | 📅 2024-08-12: Generate codebase documentation use LLM (OpenAI / Alpaca)
 * [CodeAlpaca](https://github.com/sahil280114/codealpaca) ⭐ 1,516 | 🐛 17 | 🌐 Python | 📅 2023-05-12: LLaMA trained on code instruction following.
 * [CodeTF](https://github.com/salesforce/CodeTF) ⚠️ Archived: A One-stop Transformer Library for State-of-the-art Code LLM
-* [promptr](https://github.com/ferrislucas/promptr) ⭐ 951 | 🐛 11 | 🌐 JavaScript | 📅 2026-04-24: CLI tool to operating on your codebase using GPT.
+* [promptr](https://github.com/ferrislucas/promptr) ⭐ 950 | 🐛 11 | 🌐 JavaScript | 📅 2026-04-24: CLI tool to operating on your codebase using GPT.
 * [org-ai](https://github.com/rksm/org-ai) ⭐ 825 | 🐛 45 | 🌐 Emacs Lisp | 📅 2026-01-07: Emacs org-mode with OpenAI APIs.
-* [Octopack](https://github.com/bigcode-project/octopack) ⭐ 484 | 🐛 16 | 🌐 Jupyter Notebook | 📅 2025-02-05
+* [Octopack](https://github.com/bigcode-project/octopack) ⭐ 482 | 🐛 16 | 🌐 Jupyter Notebook | 📅 2025-02-05
   * [OctoPack: Instruction Tuning Code Large Language Models
     ](https://arxiv.org/abs/2308.07124)
   * Instruct fine-tuning Code LLMs on large scale github commit dataset.
-* [MutahunterAI](https://github.com/codeintegrity-ai/mutahunter) ⭐ 306 | 🐛 2 | 🌐 Python | 📅 2026-10-20: Accelerate developer productivity and code security with our open-source AI.
+* [MutahunterAI](https://github.com/codeintegrity-ai/mutahunter) ⭐ 307 | 🐛 2 | 🌐 Python | 📅 2026-10-20: Accelerate developer productivity and code security with our open-source AI.
 * [ChatIDE](https://github.com/yagil/ChatIDE) ⭐ 220 | 🐛 5 | 🌐 TypeScript | 📅 2024-08-14: Extension let you talk to ChatGPT inside VSCode.
 * [CodeCapybara](https://github.com/FSoft-AI4Code/CodeCapybara) ⭐ 174 | 🐛 2 | 🌐 Python | 📅 2023-04-26: Open Source LLaMA Model that Follow Instruction-Tuning for Code Generation.
 * [Arctic](https://github.com/arctic-cli/interface) ⭐ 154 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-23: A terminal-first TUI that unifies multiple AI coding plans and APIs with built-in usage and quota visibility.
@@ -49,12 +49,12 @@ A list of AI coding topics.
 ## LLM Models
 
 * [CodeLlama](https://github.com/facebookresearch/codellama) ⚠️ Archived
-* [CodeGeeX 13B](https://github.com/THUDM/CodeGeeX) ⭐ 8,790 | 🐛 190 | 🌐 Python | 📅 2024-08-13
+* [CodeGeeX 13B](https://github.com/THUDM/CodeGeeX) ⭐ 8,788 | 🐛 189 | 🌐 Python | 📅 2024-08-13
 * [CodeGen 350M/2B/6B/16B](https://github.com/salesforce/CodeGen) ⭐ 5,175 | 🐛 48 | 🌐 Python | 📅 2026-06-02
 * [CodeT5 / CodeT5+](https://github.com/salesforce/CodeT5) ⚠️ Archived
 * [PolyCoder 160M/400M/2.7B](https://github.com/VHellendoorn/Code-LMs) ⭐ 1,832 | 🐛 14 | 🌐 Python | 📅 2024-07-07
 * [TransCoder](https://github.com/facebookresearch/CodeGen) ⭐ 778 | 🐛 38 | 🌐 Python | 📅 2026-03-12
-* [InCoder 1B/6B](https://github.com/dpfried/incoder) ⭐ 313 | 🐛 4 | 🌐 Python | 📅 2023-09-09
+* [InCoder 1B/6B](https://github.com/dpfried/incoder) ⭐ 312 | 🐛 4 | 🌐 Python | 📅 2023-09-09
 * [CodeGen2](https://github.com/salesforce/CodeGen2) ⭐ 267 | 🐛 9 | 🌐 Python | 📅 2026-06-02
 * [SantaCoder 1.1B](https://huggingface.co/bigcode/santacoder)
 * [replit-code-v1-3b](https://huggingface.co/replit/replit-code-v1-3b)
@@ -120,8 +120,8 @@ A list of AI coding topics.
 
 ## Peer Awesome Lists
 
-* [Awesome AI-Powered Developer Tools](https://github.com/jamesmurdza/awesome-ai-devtools) ⭐ 4,014 | 🐛 979 | 📅 2026-12-29
-* [Are copilots local yet?](https://github.com/ErikBjare/are-copilots-local-yet) ⭐ 594 | 🐛 10 | 🌐 Python | 📅 2026-12-28
+* [Awesome AI-Powered Developer Tools](https://github.com/jamesmurdza/awesome-ai-devtools) ⭐ 4,014 | 🐛 1,021 | 📅 2027-01-01
+* [Are copilots local yet?](https://github.com/ErikBjare/are-copilots-local-yet) ⭐ 594 | 🐛 11 | 🌐 Python | 📅 2026-12-28
 
 ## Star History
 
@@ -129,4 +129,4 @@ A list of AI coding topics.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
